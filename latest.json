@@ -1,0 +1,11 @@
+{
+  "version": "0.26.6",
+  "notes": "the desktop app checks for updates and installs them with one click; About SBP; fly-rock zones hole by hole and PPV / air-blast contours (2 Dec 2026)",
+  "pub_date": "2026-12-02T15:24:59.549Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGtaNlVSeExOSzNZajllVFI3MFNDN3R6aUZQeGJsOU8wWlVyZktUMk1tZHh4bVBJbHdldHhBeEhscEh5c3RPa3ZFSGI5WnlPTmNOOGRSTHFaMWFyZ0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI1MDk3CWZpbGU6U0JQXzAuMjYuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi42CnUyeUhSdDdSMG11N0FpbXA1cTFaaTU5dzhFTDhhQlBWbHg1TW5wZXhUTWIrSnI0YklUV1FmTld3bGJYZGsxdjdOK1FJaWZSZmpUMGY2cUNhT3BHaUJRPT0K",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.6/SBP_0.26.6_x64-setup.exe"
+    }
+  }
+}
