@@ -1,11 +1,11 @@
 {
-  "version": "0.26.11",
-  "notes": "V0.26.10.1–V0.26.10.4 (4 Dec 2026): front-row burden in 3D, a section through any front-row hole, burden rules, open-source licences and the copyright line",
-  "pub_date": "2026-12-04T08:32:27.268Z",
+  "version": "0.26.13",
+  "notes": "V0.26.11.1–V0.26.12.2 (4 Dec 2026): lifter (toe) holes, the marking sheet for tape and pegs, subdrill from the burden, the blast register with budget / planned / loaded reconciliation, and the site dashboard",
+  "pub_date": "2026-12-04T12:53:46.711Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG5PRHFCOUx1UWFEUk5yQTRrMTJXVU1rczY1cVJucTI0UGdVNHprYjl6Ni8xVEhTWm0zUFlzSkVVL0pMNUpIc2pNMzRjVFNSdVNtTlU2VEdNUDlWZndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzczMTQ1CWZpbGU6U0JQXzAuMjYuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTEKb2o3bWpyTjN3V3JZVSs2L015TGtvdGtGQ2svS3d3MU5tUGsxZ1ZhR1JqcCt6Wkk1c2lWdllVRmxqcFpHMi9YMDJDWGtCblhLN0YzSFRtcjNucy92QXc9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.11/SBP_0.26.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHJpWXRqWUxvdmRDUm4xUTRDTzNDbThOcTVRelhKRGZ5OUdvZ2ptZEZNek1VdlgxRnFQODBsQ3M3Mkx4alg5NFVHWmpQZVJCYU9VV2lBWHlBbnArUkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg4ODI0CWZpbGU6U0JQXzAuMjYuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTMKYmtKemJmM2Nac1RQUGpicU5SM3NVQVZ5b3R1eVVleVZsVGx5MmFiYkZkajhNSjlvWkExWWhJTmpXTXRtdmtPMTluL1YraWRyWlptK285OU5aSEFvQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.13/SBP_0.26.13_x64-setup.exe"
     }
   }
 }
