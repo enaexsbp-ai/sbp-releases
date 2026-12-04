@@ -1,11 +1,11 @@
 {
-  "version": "0.26.10",
-  "notes": "V0.26.9.1–V0.26.9.2 (4 Dec 2026): timing along a line inside a zone, wall control at the final wall (pre-split line and buffer row)",
-  "pub_date": "2026-12-04T04:07:23.198Z",
+  "version": "0.26.11",
+  "notes": "V0.26.10.1–V0.26.10.4 (4 Dec 2026): front-row burden in 3D, a section through any front-row hole, burden rules, open-source licences and the copyright line",
+  "pub_date": "2026-12-04T08:32:27.268Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGxHQ3BWdlM1T0lRek5rTCtxSDJzQ203dG9VUlFyTjNqUm42TEgxT0ZCWEgvamo4Szh4L2VtN3dTazhZR2htVTZDZmcrKy9jb1NOaEdrMjh2azJyTkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU3MjQxCWZpbGU6U0JQXzAuMjYuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTAKUG5RMjduM1dKWFdVK21wSmZCUnlvNGVEY2Y3R0JkVklSTW5ZQWN3aHdoc0ZQMEFmck0zTTBnUHBscS8yREtVVmVLSElhM2VlN2E1aDJtc2xqRU1ERHc9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.10/SBP_0.26.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG5PRHFCOUx1UWFEUk5yQTRrMTJXVU1rczY1cVJucTI0UGdVNHprYjl6Ni8xVEhTWm0zUFlzSkVVL0pMNUpIc2pNMzRjVFNSdVNtTlU2VEdNUDlWZndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzczMTQ1CWZpbGU6U0JQXzAuMjYuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTEKb2o3bWpyTjN3V3JZVSs2L015TGtvdGtGQ2svS3d3MU5tUGsxZ1ZhR1JqcCt6Wkk1c2lWdllVRmxqcFpHMi9YMDJDWGtCblhLN0YzSFRtcjNucy92QXc9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.11/SBP_0.26.11_x64-setup.exe"
     }
   }
 }
