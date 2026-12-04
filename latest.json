@@ -1,11 +1,11 @@
 {
-  "version": "0.26.13",
-  "notes": "V0.26.11.1–V0.26.12.2 (4 Dec 2026): lifter (toe) holes, the marking sheet for tape and pegs, subdrill from the burden, the blast register with budget / planned / loaded reconciliation, and the site dashboard",
-  "pub_date": "2026-12-04T12:53:46.711Z",
+  "version": "0.26.14",
+  "notes": "V0.26.13.1 (4 Dec 2026): measured against predicted, blast by blast and on the site dashboard",
+  "pub_date": "2026-12-04T13:20:00.553Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHJpWXRqWUxvdmRDUm4xUTRDTzNDbThOcTVRelhKRGZ5OUdvZ2ptZEZNek1VdlgxRnFQODBsQ3M3Mkx4alg5NFVHWmpQZVJCYU9VV2lBWHlBbnArUkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg4ODI0CWZpbGU6U0JQXzAuMjYuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTMKYmtKemJmM2Nac1RQUGpicU5SM3NVQVZ5b3R1eVVleVZsVGx5MmFiYkZkajhNSjlvWkExWWhJTmpXTXRtdmtPMTluL1YraWRyWlptK285OU5aSEFvQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.13/SBP_0.26.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHF1UjE3cTY2WTlMT09IZENwY0FHdjQ4dUJka3lZNWJVUmRXaEgvS1JrbGpqdTBlWHBmNm1PVkRPTkZDWHg2L1pYN09mYU5RL1ZWMzNUV2V1dlhmdGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwMzk4CWZpbGU6U0JQXzAuMjYuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTQKR2plcGxROWZHMFUxT2hXUW9jVW51ZUZsRkxHUGV4M2owVFBtY1VnNVVjN0QyUERLYW9zVlVKWUpJd0dadEhLNTk4WG0wYktlbG9UTGJLTGJvYUdnRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.14/SBP_0.26.14_x64-setup.exe"
     }
   }
 }
