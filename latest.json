@@ -1,11 +1,11 @@
 {
-  "version": "0.26.16",
-  "notes": "V0.26.14.1–V0.26.15.3 (4–5 Dec 2026): firing histogram, big DXF surfaces, layer looks and glow, crop to an area, turning the plan, tidier design and predictions panels, spacing rings and dragging holes, views in the report, hole types, rows and names, tilted floor; chevron and click timing the old SBP way, and the old SBP reports from a Reports button in the top bar",
-  "pub_date": "2026-12-05T03:57:49.330Z",
+  "version": "0.26.17",
+  "notes": "V0.26.16.1–V0.26.16.9 (5 Dec 2026): shock tube tied by hand, the timing analysis window with the delay scatter, programming paths and the DaveyTronic PU file, fire every hole alone, imported timing, filled contours, zone printouts, the borehole table and the design comparison",
+  "pub_date": "2026-12-05T05:25:11.131Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHY4VEpmQXRndTN3MWtxbkx3ZnVON1UxaExIY21VOVNrZ0Y5N1IxMzA2UkFuam8vKzlrSGs3V2JMOUdmWE1OK09Ycks2Y2tpdEhxOGpvaStvWnhZWHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQzMDY3CWZpbGU6U0JQXzAuMjYuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTYKcWlrTy93TEcrWFFQbG1XeVdHZzRXMEtGMVJTK0I2NWMyeHplVjJFcDVoT0diVmRCU0NydWMxUjZ0Q1lFbm80aHdDKy85dVJOa3MyVG16bFZPRHo2QkE9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.16/SBP_0.26.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHBSQ1lPSGgwMXM1eEQvaFJGMUhqQTJNTHQ2SVBLU3IyS3kvMjR2dlNXOUtwZWVzRXNPREpJR2VmZ2tudHBUb2RMaWJQcTBJMmM0NHcybm5zbTlUVGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ4MzA5CWZpbGU6U0JQXzAuMjYuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTcKcVVrT2RGQzVNdDFoT1NHbWpPYlZNZC9HdlZiSG5ZOS90WFM0ZEpReG92Qm1LN01uYjRld3o4YVl1MVVZTnJFM0Z5U1lOSmdscEZzeDk2c0RDSkVYRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.17/SBP_0.26.17_x64-setup.exe"
     }
   }
 }
