@@ -1,11 +1,11 @@
 {
-  "version": "0.26.17",
-  "notes": "V0.26.16.1–V0.26.16.9 (5 Dec 2026): shock tube tied by hand, the timing analysis window with the delay scatter, programming paths and the DaveyTronic PU file, fire every hole alone, imported timing, filled contours, zone printouts, the borehole table and the design comparison",
-  "pub_date": "2026-12-05T05:25:11.131Z",
+  "version": "0.26.18",
+  "notes": "V0.26.17.1 (5 Dec 2026): showing the damage map no longer stops the app",
+  "pub_date": "2026-12-05T10:56:53.039Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHBSQ1lPSGgwMXM1eEQvaFJGMUhqQTJNTHQ2SVBLU3IyS3kvMjR2dlNXOUtwZWVzRXNPREpJR2VmZ2tudHBUb2RMaWJQcTBJMmM0NHcybm5zbTlUVGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ4MzA5CWZpbGU6U0JQXzAuMjYuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTcKcVVrT2RGQzVNdDFoT1NHbWpPYlZNZC9HdlZiSG5ZOS90WFM0ZEpReG92Qm1LN01uYjRld3o4YVl1MVVZTnJFM0Z5U1lOSmdscEZzeDk2c0RDSkVYRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.17/SBP_0.26.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGdxNVpGOHBISDJpWENzK2VKRUFza2o0aVMyWGEyUS9PR0VRZDZJYXNmdkZpQk5BaTNsWE9NaXhqL29Nckxod0ZHUW1Ua3B0cVd2RDVsSFhIL3loM3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY4MjExCWZpbGU6U0JQXzAuMjYuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTgKekxpVjB4VWZnbXY0a3IyRjBRTDFSN01jM1lSNWpGWXdnSnJxZVBCMklFdmIxVXV6dTZaSVdraWM0Vm1WTUo1MnRrZUVFK0MzeEJWcGY5eThZc0l0Qmc9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.18/SBP_0.26.18_x64-setup.exe"
     }
   }
 }
