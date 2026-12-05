@@ -1,11 +1,11 @@
 {
-  "version": "0.26.14",
-  "notes": "V0.26.13.1 (4 Dec 2026): measured against predicted, blast by blast and on the site dashboard",
-  "pub_date": "2026-12-04T13:20:00.553Z",
+  "version": "0.26.16",
+  "notes": "V0.26.14.1–V0.26.15.3 (4–5 Dec 2026): firing histogram, big DXF surfaces, layer looks and glow, crop to an area, turning the plan, tidier design and predictions panels, spacing rings and dragging holes, views in the report, hole types, rows and names, tilted floor; chevron and click timing the old SBP way, and the old SBP reports from a Reports button in the top bar",
+  "pub_date": "2026-12-05T03:57:49.330Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHF1UjE3cTY2WTlMT09IZENwY0FHdjQ4dUJka3lZNWJVUmRXaEgvS1JrbGpqdTBlWHBmNm1PVkRPTkZDWHg2L1pYN09mYU5RL1ZWMzNUV2V1dlhmdGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwMzk4CWZpbGU6U0JQXzAuMjYuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTQKR2plcGxROWZHMFUxT2hXUW9jVW51ZUZsRkxHUGV4M2owVFBtY1VnNVVjN0QyUERLYW9zVlVKWUpJd0dadEhLNTk4WG0wYktlbG9UTGJLTGJvYUdnRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.14/SBP_0.26.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHY4VEpmQXRndTN3MWtxbkx3ZnVON1UxaExIY21VOVNrZ0Y5N1IxMzA2UkFuam8vKzlrSGs3V2JMOUdmWE1OK09Ycks2Y2tpdEhxOGpvaStvWnhZWHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQzMDY3CWZpbGU6U0JQXzAuMjYuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTYKcWlrTy93TEcrWFFQbG1XeVdHZzRXMEtGMVJTK0I2NWMyeHplVjJFcDVoT0diVmRCU0NydWMxUjZ0Q1lFbm80aHdDKy85dVJOa3MyVG16bFZPRHo2QkE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.16/SBP_0.26.16_x64-setup.exe"
     }
   }
 }
