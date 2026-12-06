@@ -1,11 +1,11 @@
 {
-  "version": "0.26.20",
-  "notes": "V0.26.19.1 (6 Dec 2026): signature-hole timing takes the trace’s zero from its pre-trigger and tapers its ends, so hundreds of charges no longer add up to a slow swell; the example trace is wave packets with no net area",
-  "pub_date": "2026-12-06T16:15:05.690Z",
+  "version": "0.26.21",
+  "notes": "Twenty-first push — V0.26.20.1 (6 Dec 2026): hardness from the drill (MWD): a hardness index and class per hole from the drill’s log, a hardness map, and the index and class in the colour and charge rules",
+  "pub_date": "2026-12-06T16:39:30.526Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGtlT0JrUE5FanQzdzluSjVLWVI1am1xK09ZUkozcGNKWmFROVJraVlxMy9xRzQxZVBaaXk4MzJmTExyRGFKK29VTVZQb3FFUGEwVmtKNUxIOUF3TXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczNzAzCWZpbGU6U0JQXzAuMjYuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMjAKcmk0TmM0MW1Ed1hQL3JyZmlRSittVkU3dWdHMnFENThXL1kray8yOEt1bitGcXZvMHFjdHRzN0xXSTBKOFZGaGR3czJpVDliS3lHeGw1cHVsUlFxQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.20/SBP_0.26.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGpKK0RJQktiQkRIa09BSmRETWc5VTJSb2Fac1pEWkVwcVFyZGpYMkJpbVNmTzlmMitrZ0VwRnZ2YnhVR25NQndWa01DMHRUaThhajZJUGtySDFiQlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1MTY4CWZpbGU6U0JQXzAuMjYuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMjEKTXdBR2dyQnFRc2JlOTF1MWQ5R29mKzlLeFpIMVB3U3lIUU0yeTRER202ZWlyQXlPNHQ5ZnVadjFQTVpzMHlDcEs1Y2ZrNnh6cVJ0Y0VUMXhrVWtrQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.21/SBP_0.26.21_x64-setup.exe"
     }
   }
 }
