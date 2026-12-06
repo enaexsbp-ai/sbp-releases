@@ -1,11 +1,11 @@
 {
-  "version": "0.26.18",
-  "notes": "V0.26.17.1 (5 Dec 2026): showing the damage map no longer stops the app",
-  "pub_date": "2026-12-05T10:56:53.039Z",
+  "version": "0.26.19",
+  "notes": "V0.26.18.1 (6 Dec 2026): signature-hole timing (a seismograph trace added up charge by charge at a structure, with the delay scatter, and the best delay between holes on the nearest row)",
+  "pub_date": "2026-12-06T15:04:06.769Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGdxNVpGOHBISDJpWENzK2VKRUFza2o0aVMyWGEyUS9PR0VRZDZJYXNmdkZpQk5BaTNsWE9NaXhqL29Nckxod0ZHUW1Ua3B0cVd2RDVsSFhIL3loM3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY4MjExCWZpbGU6U0JQXzAuMjYuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTgKekxpVjB4VWZnbXY0a3IyRjBRTDFSN01jM1lSNWpGWXdnSnJxZVBCMklFdmIxVXV6dTZaSVdraWM0Vm1WTUo1MnRrZUVFK0MzeEJWcGY5eThZc0l0Qmc9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.18/SBP_0.26.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG1nSEZEb0ZqTHhqRW1ZcXJvNEE4NFE4V0V1ZHJMbTlZbEU4bWIrWkt0VFlYUFRqWW9BWEZCR3h1VEdBTGNmbjlEemN3Z3EyN3NlampBRGFNQnZHSmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5NDQ0CWZpbGU6U0JQXzAuMjYuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTkKdmo0Y2RidXpWTnp2Q3BqM3pmNUw3YWFqZktwbU5xNjQzM2NjWkpRWklnc3ZSS0Zvdlk0MDlVZHhZKzY4b08yT25Wb2lQcVR4Y2N0cjRWVnRoS1RrRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.19/SBP_0.26.19_x64-setup.exe"
     }
   }
 }
