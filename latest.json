@@ -1,11 +1,11 @@
 {
-  "version": "0.26.19",
-  "notes": "V0.26.18.1 (6 Dec 2026): signature-hole timing (a seismograph trace added up charge by charge at a structure, with the delay scatter, and the best delay between holes on the nearest row)",
-  "pub_date": "2026-12-06T15:04:06.769Z",
+  "version": "0.26.20",
+  "notes": "V0.26.19.1 (6 Dec 2026): signature-hole timing takes the trace’s zero from its pre-trigger and tapers its ends, so hundreds of charges no longer add up to a slow swell; the example trace is wave packets with no net area",
+  "pub_date": "2026-12-06T16:15:05.690Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG1nSEZEb0ZqTHhqRW1ZcXJvNEE4NFE4V0V1ZHJMbTlZbEU4bWIrWkt0VFlYUFRqWW9BWEZCR3h1VEdBTGNmbjlEemN3Z3EyN3NlampBRGFNQnZHSmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5NDQ0CWZpbGU6U0JQXzAuMjYuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMTkKdmo0Y2RidXpWTnp2Q3BqM3pmNUw3YWFqZktwbU5xNjQzM2NjWkpRWklnc3ZSS0Zvdlk0MDlVZHhZKzY4b08yT25Wb2lQcVR4Y2N0cjRWVnRoS1RrRGc9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.19/SBP_0.26.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGtlT0JrUE5FanQzdzluSjVLWVI1am1xK09ZUkozcGNKWmFROVJraVlxMy9xRzQxZVBaaXk4MzJmTExyRGFKK29VTVZQb3FFUGEwVmtKNUxIOUF3TXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczNzAzCWZpbGU6U0JQXzAuMjYuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMjAKcmk0TmM0MW1Ed1hQL3JyZmlRSittVkU3dWdHMnFENThXL1kray8yOEt1bitGcXZvMHFjdHRzN0xXSTBKOFZGaGR3czJpVDliS3lHeGw1cHVsUlFxQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.20/SBP_0.26.20_x64-setup.exe"
     }
   }
 }
