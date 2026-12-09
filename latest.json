@@ -1,11 +1,11 @@
 {
-  "version": "0.26.23",
-  "notes": "Twenty-third push — V0.26.22.1 to V0.26.22.8 (8 December 2026): Undo and Redo for everything; panels that slide away; the 12 main colours; single lines picked; Crop on the Data ribbon for every model at once, freehand, cut at the line, then re-triangulate; colour by height; a bench bottom on every blast and holes pushed to it; Place pattern after O-Pitblast; charging only on the Charging step; snaps that say what they took, ortho along the turned plan, JOIN, EXPLODE, TRIM, EXTEND; Plan and 3D the same way round; the timing bisector by click and drag",
-  "pub_date": "2026-12-08T15:28:47.096Z",
+  "version": "0.26.24",
+  "notes": "Twenty-fourth push — V0.26.23.1 and V0.26.23.2 (9 December 2026): SBP opens on a home page with your projects (customer, pit, bench, block) that save themselves; New design from scratch, within a mine polygon or from a hole file; Start from a rock and the rules of thumb; the modules SBP Timing, SBP Design and SBP Pro; Move blast and make the plan's turn real, copy and paste holes, a face line per blast; display settings, labels moved with the mouse and hole info; reading back a PU file from the field; shock tube connector lengths and lead-in line; the Blast design summary first",
+  "pub_date": "2026-12-09T07:06:49.059Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG1UaTJmbWIxRzFVN01zakgyWDhURnBuaEp1a0d2V1dZNWpUVytTSlFHNEMzb2c4aklzMU4xT3BmdktvbFhUUFJFSVl1dUhCMWJGdnc2d2ZLa20xQmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQzNzI1CWZpbGU6U0JQXzAuMjYuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMjMKTXlBY1pJYW1yMXVHalZHL1ZtUVZ1UDRjalBFWEZFVFRsUFVXK3FxNFdSS0w2Y29LWVg0ZWt3V1JPQS9jdkhpTVlOdlNsUE9JenVnVFBmY3NEUXQzQmc9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.23/SBP_0.26.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHZ5T0hJMjdEYVJXaTBHZmMrYXFOaGtGaU1lNXVOTmhXQlYrU25GVVNkKy8wcUlJbVpPc3VuSlpZY0dKcXdLK2FEOEFCMlFZQzNocG9MUHpFNG9NbEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAwMDA1CWZpbGU6U0JQXzAuMjYuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMjQKT09Ia3FBVDVjY2dXaVZyUnVtZ2RYSjZ3Zy9NaDZkOWM3ZlR3V21HMVcwcTR5MS9kdDZmYzd4RXF6R0YrcWt0NCtQQTBHQ2xSQ25SZTJwVlA2R0RoRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.24/SBP_0.26.24_x64-setup.exe"
     }
   }
 }
