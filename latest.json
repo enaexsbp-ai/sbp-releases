@@ -1,11 +1,11 @@
 {
-  "version": "0.26.25",
-  "notes": "Twenty-fifth push — V0.26.24.1 and V0.26.24.2 (10 December 2026): projects online. Sign in from the home page (Online); put a pit online and everyone signed in sees it; opening a pit checks it out to you (others open it read-only), each save goes online, going home checks it in, or keep it checked out to work offline; nothing is overwritten (keep yours or take the online one); People and modules for admins, and each person sees their module. The online store (Supabase project SBP, organisation Enaex SBP) is live",
-  "pub_date": "2026-12-11T13:17:59.941Z",
+  "version": "0.26.26",
+  "notes": "Twenty-sixth push — V0.26.25.1 (13 December 2026): SBP Field online. Signed in, a blast's Field QA/QC sends it to SBP Field online; on the tablet, sign in and the blast is in Jobs from SBP; readings stay on the device and go online with Sync (by itself, also with several people on one blast: the reading recorded last wins); back in SBP, Get the field results online and Close the job. Needs script 002 in the SBP Supabase project",
+  "pub_date": "2026-12-13T16:12:03.621Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHBaaHlLWWRLSkx6NUd4czBFV0MxUFVlQmZqTnJScTRsRXVqVVlUbTJUY0dvdjBIWmpSUmp2U3hhaHA0M3JLa3I2WE83eDFQTWE0SHVGR2JNL3J0QXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1MDc4CWZpbGU6U0JQXzAuMjYuMjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMjUKeENzbitHM2FML1NJMDkrREVqOW9xS0RoVWsrZk1OMVJRczNLYnJtZVFFOWV6UHlBakNablNPc2NyL0R6Si9oaU9qWjJJTDREM2JBeGEwQjNOdWkvQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.25/SBP_0.26.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG9aQXBXeElTZ1F5dlRjTjZCSzlESHR4cnlQUFpYS1ZEV1hKVytNUWF2UElxbFFFSzVVbE9sNWNvZ25meGYvTHZtUUlrNndXYnJKTUZIRmFLVk42NndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc4MzIxCWZpbGU6U0JQXzAuMjYuMjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMjYKRDZLT3pnVjg2cGowSWRvOEF5clpNL0lLamtCRStWdFZ5NkJQK0phVzYwVW9aR3lWbmRyTGVWQ3k2NS95T1VOSHNldVh6dHVmUFI5REtTREpiM3NEREE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.26/SBP_0.26.26_x64-setup.exe"
     }
   }
 }
