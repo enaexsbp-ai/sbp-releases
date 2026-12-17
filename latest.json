@@ -1,11 +1,11 @@
 {
-  "version": "0.26.33",
-  "notes": "Thirty-third push — V0.26.32.1 (17 December 2026): Find a tool (Ctrl+K: any command of any phase by name; Enter runs it), a quick bar for picked holes (Charge these, Time these, Delete, Select none) and right-click menus on a hole, the plan and a layer (a right-drag still pans)",
-  "pub_date": "2026-12-17T18:03:43.099Z",
+  "version": "0.26.34",
+  "notes": "Thirty-fourth push — V0.26.33.1 (17 December 2026): site templates (a charge plan or a timing saved with the pit and listed in Charge plan ▾ / Pattern ▾ for the next blast; Data → Site templates with Export and Import) and Predictions, Full width (every part at once across the screen; Back to the plan returns). The new screen layout is complete",
+  "pub_date": "2026-12-17T19:51:39.269Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHVmUkRhT1hmNWZnSWd2VXdySXFTUkMyTHllQmVQL1ZKT0pHNFhZa0w4UnVlQS9nZjZxVCszZlBLbUpGSUJtN0VUdUYyWXlockpjWGVYdGZ3YTV6a1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMwNjIxCWZpbGU6U0JQXzAuMjYuMzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzMKOXlLVWh6ZXNRTTlMMndFQ20zTXh0bVRQdU1hUUJOUERXOUFxNTEvcCsrZnVSWmJQZUxTbVNReGwwenNna2RPcHNCY3MzTWsvdS9Ra0RPNlRkUnovQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.33/SBP_0.26.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGcyOWtuOXM0Sk4zcmwvM3VUNWJ6bXZSd1p1RXJsZ1FxZFh3VTVLM2YyN3dyTlNWVGdweUpxbXdNQnROVHNFQWRkYk5oVkU0dTZQLy9jYXZLQ0UvU1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3MDk3CWZpbGU6U0JQXzAuMjYuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzQKczE1dE9qaEhSQXVKWG92UExXTDdUNjhEeldaOG45dDRsQWJYTUZ6OTJ5bTJxdHRMalYzeFJMVjRhSFhsYXZmN2ozTmE1Lys0aEJwS0dtVkR2cVJzQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.34/SBP_0.26.34_x64-setup.exe"
     }
   }
 }
