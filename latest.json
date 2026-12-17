@@ -1,11 +1,11 @@
 {
-  "version": "0.26.32",
-  "notes": "Thirty-second push — V0.26.31.1 (17 December 2026): a screen with room for the plan. The right-hand panel is a card over the plan, there only while a tool is open (it folds to a tab); the hole table and the checks are in a drawer under the plan; a blast summary strip under the ribbon and amber / red step lights; picking a blast frames it; the Layers panel folds to a rail",
-  "pub_date": "2026-12-17T16:39:34.766Z",
+  "version": "0.26.33",
+  "notes": "Thirty-third push — V0.26.32.1 (17 December 2026): Find a tool (Ctrl+K: any command of any phase by name; Enter runs it), a quick bar for picked holes (Charge these, Time these, Delete, Select none) and right-click menus on a hole, the plan and a layer (a right-drag still pans)",
+  "pub_date": "2026-12-17T18:03:43.099Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGtOdExzWnM1cjQyUDFpQm9heUk1bHhEcDcxYW80SXFJTzRNZW9SbkxTZklUTGdRS2pzZXJ4UjJKS0tkNGNqa3dRMUJvYU1obnNWVjZLK1ZOT2RvZEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1NTcyCWZpbGU6U0JQXzAuMjYuMzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzIKcXMwaXdwNTRrdzZ4T21USDYwNXE0TjQ3akxuZ2R2eWYrZWRBNS8xS0xaWXZGOXB2OThVZkV1TThLbWN4dUs4QllsNDdvcUtkblVyNkUyV1VPSDhLQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.32/SBP_0.26.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHVmUkRhT1hmNWZnSWd2VXdySXFTUkMyTHllQmVQL1ZKT0pHNFhZa0w4UnVlQS9nZjZxVCszZlBLbUpGSUJtN0VUdUYyWXlockpjWGVYdGZ3YTV6a1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMwNjIxCWZpbGU6U0JQXzAuMjYuMzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzMKOXlLVWh6ZXNRTTlMMndFQ20zTXh0bVRQdU1hUUJOUERXOUFxNTEvcCsrZnVSWmJQZUxTbVNReGwwenNna2RPcHNCY3MzTWsvdS9Ra0RPNlRkUnovQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.33/SBP_0.26.33_x64-setup.exe"
     }
   }
 }
