@@ -1,11 +1,11 @@
 {
-  "version": "0.26.29",
-  "notes": "Twenty-ninth push — V0.26.28.1 (14 December 2026): SBP Field as an Android app, on the face plan. The bench app shows the blast's face plan with the free face along the bottom (one finger moves, two fingers zoom and turn); tap a hole and record its actual length and stemming; it syncs as UGEval's capture app does (every job on the device, the red / amber / green light, who is using this device?, sign-out sends first). The Android app file (android/out/SBP-Field-1.0.0.apk, signed with the SBP Field key) installs from Docs\\Installing the SBP Field Android app.md; SBP Field's site is live with the matching check file. Field QA/QC counts long holes and stemming off plan",
-  "pub_date": "2026-12-17T10:42:26.705Z",
+  "version": "0.26.31",
+  "notes": "Thirty-first push — V0.26.30.1 (17 December 2026): Training in SBP. A Training button (home page and top bar) opens one library of presentations, demo and screen recordings and documents, sorted by the step of the cycle; files up to 50 MB in the online store, bigger recordings as OneDrive / SharePoint links; videos play inside SBP; SBP admins add, order and remove. Script 004 run on the live store the same day (8 PASS). Sign in (Online, top right) to open it",
+  "pub_date": "2026-12-17T15:46:16.192Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGs0ODNacndGMW5qNUlHMndwVHN1aTVqTTJqbWJuVUxkVXpqck9JSDcxeEtNd25EeisybmNQSUxsMUgvOWJEalRIaXZqL0NFSTlVNkp5cG55VFlUZkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA0MTQ0CWZpbGU6U0JQXzAuMjYuMjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMjkKQU9rQ1RURGdKZlR5dXF1SkVZaWJRNU9zcXg3eEFXN1NlVEl4RnZ6MUVxNmgzSFFiamV3U2J2SmZDb3hhRk5WeUsrVTB0TmRVemFwMC8wenhJNElXQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.29/SBP_0.26.29_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHZuemwyN21zcGYrTDc2WEk4ZmtsMmVyWUN4cU13bUNpWGd2YUhucW5pdVY1RzdQNmYzN3lBK3FrTi9KNktvZFB1aThBZURqMG9xRjN2czZJc2ZPR2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIyMzc0CWZpbGU6U0JQXzAuMjYuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzEKTlJVM3RuL01qcHZ6RjJFR2x0b09nblNBNjdNakdkdlN1Ym5tMEhaTjhBMWR5OTNHRU5oNkhReU1LSVNlQWQ3TjZEUVZYLzdZdFg2TXFwMnp2WXp4REE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.31/SBP_0.26.31_x64-setup.exe"
     }
   }
 }
