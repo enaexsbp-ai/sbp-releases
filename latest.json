@@ -1,11 +1,11 @@
 {
-  "version": "0.26.31",
-  "notes": "Thirty-first push — V0.26.30.1 (17 December 2026): Training in SBP. A Training button (home page and top bar) opens one library of presentations, demo and screen recordings and documents, sorted by the step of the cycle; files up to 50 MB in the online store, bigger recordings as OneDrive / SharePoint links; videos play inside SBP; SBP admins add, order and remove. Script 004 run on the live store the same day (8 PASS). Sign in (Online, top right) to open it",
-  "pub_date": "2026-12-17T15:46:16.192Z",
+  "version": "0.26.32",
+  "notes": "Thirty-second push — V0.26.31.1 (17 December 2026): a screen with room for the plan. The right-hand panel is a card over the plan, there only while a tool is open (it folds to a tab); the hole table and the checks are in a drawer under the plan; a blast summary strip under the ribbon and amber / red step lights; picking a blast frames it; the Layers panel folds to a rail",
+  "pub_date": "2026-12-17T16:39:34.766Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHZuemwyN21zcGYrTDc2WEk4ZmtsMmVyWUN4cU13bUNpWGd2YUhucW5pdVY1RzdQNmYzN3lBK3FrTi9KNktvZFB1aThBZURqMG9xRjN2czZJc2ZPR2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIyMzc0CWZpbGU6U0JQXzAuMjYuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzEKTlJVM3RuL01qcHZ6RjJFR2x0b09nblNBNjdNakdkdlN1Ym5tMEhaTjhBMWR5OTNHRU5oNkhReU1LSVNlQWQ3TjZEUVZYLzdZdFg2TXFwMnp2WXp4REE9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.31/SBP_0.26.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGtOdExzWnM1cjQyUDFpQm9heUk1bHhEcDcxYW80SXFJTzRNZW9SbkxTZklUTGdRS2pzZXJ4UjJKS0tkNGNqa3dRMUJvYU1obnNWVjZLK1ZOT2RvZEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1NTcyCWZpbGU6U0JQXzAuMjYuMzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzIKcXMwaXdwNTRrdzZ4T21USDYwNXE0TjQ3akxuZ2R2eWYrZWRBNS8xS0xaWXZGOXB2OThVZkV1TThLbWN4dUs4QllsNDdvcUtkblVyNkUyV1VPSDhLQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.32/SBP_0.26.32_x64-setup.exe"
     }
   }
 }
