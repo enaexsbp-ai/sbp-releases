@@ -1,11 +1,11 @@
 {
-  "version": "0.26.34",
-  "notes": "Thirty-fourth push — V0.26.33.1 (17 December 2026): site templates (a charge plan or a timing saved with the pit and listed in Charge plan ▾ / Pattern ▾ for the next blast; Data → Site templates with Export and Import) and Predictions, Full width (every part at once across the screen; Back to the plan returns). The new screen layout is complete",
-  "pub_date": "2026-12-17T19:51:39.269Z",
+  "version": "0.26.35",
+  "notes": "Thirty-fifth push — V0.26.34.1 (22 December 2026): an imported blast without burden and spacing in its file now gets them right from the hole layout, so its powder factor and fly-rock zone make sense (one demo blast read a 155 km zone); Predictions also notes a front-row burden that is unusual for the hole size",
+  "pub_date": "2026-12-22T06:02:07.848Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGcyOWtuOXM0Sk4zcmwvM3VUNWJ6bXZSd1p1RXJsZ1FxZFh3VTVLM2YyN3dyTlNWVGdweUpxbXdNQnROVHNFQWRkYk5oVkU0dTZQLy9jYXZLQ0UvU1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3MDk3CWZpbGU6U0JQXzAuMjYuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzQKczE1dE9qaEhSQXVKWG92UExXTDdUNjhEeldaOG45dDRsQWJYTUZ6OTJ5bTJxdHRMalYzeFJMVjRhSFhsYXZmN2ozTmE1Lys0aEJwS0dtVkR2cVJzQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.34/SBP_0.26.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGtwMzVsekkxNWVQZnRjNGJSMHEzZllkcmtia0Rzbll6dFpuZENlTEwvRlJ3M1ZZN1FzL2RiMFpVSHpEaWtrV3B3U3EwK1BXTWtFVkRYWUZWVXVvTWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE5MzI1CWZpbGU6U0JQXzAuMjYuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzUKMENCUW1jWEtLbnA3MmlESW9qa0xRbnVLTjdUbFRMQis1OWVpVEZrY1pXMVVJTGRoVFBHSUx5WU5DWHFJOEo0ZGpFV1VKTGFDMXY1V0hoTG14NW1QQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.35/SBP_0.26.35_x64-setup.exe"
     }
   }
 }

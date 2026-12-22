@@ -2,6 +2,7 @@
 
 Installers for SBP (Surface Blast Program, Enaex Africa), for Windows. The desktop app checks this list for updates by itself.
 
+- **SBP V0.26.35.0** — [SBP_0.26.35_x64-setup.exe](0.26.35/SBP_0.26.35_x64-setup.exe)
 - **SBP V0.26.34.0** — [SBP_0.26.34_x64-setup.exe](0.26.34/SBP_0.26.34_x64-setup.exe)
 - **SBP V0.26.33.0** — [SBP_0.26.33_x64-setup.exe](0.26.33/SBP_0.26.33_x64-setup.exe)
 - **SBP V0.26.32.0** — [SBP_0.26.32_x64-setup.exe](0.26.32/SBP_0.26.32_x64-setup.exe)
