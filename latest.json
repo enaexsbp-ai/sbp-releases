@@ -1,11 +1,11 @@
 {
-  "version": "0.26.35",
-  "notes": "Thirty-fifth push — V0.26.34.1 (22 December 2026): an imported blast without burden and spacing in its file now gets them right from the hole layout, so its powder factor and fly-rock zone make sense (one demo blast read a 155 km zone); Predictions also notes a front-row burden that is unusual for the hole size",
-  "pub_date": "2026-12-22T06:02:07.848Z",
+  "version": "0.26.36",
+  "notes": "The buttons at the top right fit on smaller screens again. When space is short, Export .sbp, Reports, Training, Light / dark and About move under More, and Plan / 3D always stays in sight.",
+  "pub_date": "2026-12-22T13:58:52.389Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGtwMzVsekkxNWVQZnRjNGJSMHEzZllkcmtia0Rzbll6dFpuZENlTEwvRlJ3M1ZZN1FzL2RiMFpVSHpEaWtrV3B3U3EwK1BXTWtFVkRYWUZWVXVvTWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE5MzI1CWZpbGU6U0JQXzAuMjYuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzUKMENCUW1jWEtLbnA3MmlESW9qa0xRbnVLTjdUbFRMQis1OWVpVEZrY1pXMVVJTGRoVFBHSUx5WU5DWHFJOEo0ZGpFV1VKTGFDMXY1V0hoTG14NW1QQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.35/SBP_0.26.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG02TTRHVkJxWG1PSHEyZ3FHc1g0d3R6QnBvb01yZWMrSWJXd3liSVpqRklMdXhxSFF6SnY3dElwZ3VXdlBkeHhrdUJQb1MwUzNMWTFhV2lXUlZjMHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ3OTI5CWZpbGU6U0JQXzAuMjYuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzYKVk0vbHhvR2hqdTNJRW1OZmErOWZLQ3RuOGJFOVZranJGV3NwczZyTWE5d2h4c2hJOU1zRjA4eTU4eWlUeU5ic2J2WUVlYXN0aTJtWjdmeE41NUw2QUE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.36/SBP_0.26.36_x64-setup.exe"
     }
   }
 }
