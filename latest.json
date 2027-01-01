@@ -1,11 +1,11 @@
 {
-  "version": "0.27.1",
-  "notes": "New on the home page: a Dashboard with every blast of every pit, and a list of what the coming blasts still need. New under Predictions: an energy map, the muck pile, What if it varies, Review and sign-off (it shows when an approved design was changed), and Blast day with clearance, guards and a timetable. The powder factor now shows for imported blasts on the Charging step.",
-  "pub_date": "2027-01-01T15:36:12.430Z",
+  "version": "0.27.2",
+  "notes": "New under Predictions: an After-blast report. It puts planned and found side by side for a fired blast, as a card and a PDF, and shows where SBP’s predictions run high or low at your pit. Field QA/QC can now read what SBP Field will record about loading: product, batch, kg, cup density and photos. The date box under Blast day is no longer cut off.",
+  "pub_date": "2027-01-01T19:00:45.058Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHI5cU1uUVAreEgxWVRDMHJRdDNpdkM2Zlp2Z0FyL2loSUxNTzcxcjFXZU5Uc2oyRmx4RU8rVGJSY3VTYzY2blJ3djlEeWxyYnE5S09HSWladHR0MHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3NzcwCWZpbGU6U0JQXzAuMjcuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy4xCnc0STNoc0lsbXRRZjl6bU0vUWhxYjlBTkVLQ1djNEV3TkZYdFlGN2RUMnhrNE5WVkZSUWNVZ1NzbFo0M3dJd3RsM0l0ZUZLVUR3Tmw2YitjNHhDekR3PT0K",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.27.1/SBP_0.27.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSGhzWnIyZDlHdERya1N0bFAyNE9VU2xNRnRSNzFhWERvK2hTZWF5dDhvcFQxNS81WEtXWUlYTHhzdkJwcUdsNlQ2d3gvb3JKaWhkQlJVUGg0UVY2d0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODMwMDQzCWZpbGU6U0JQXzAuMjcuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy4yCi8wUnJTMkhDODJLSUNkVmltMysxQWRSYjBQRXVHSngzengxenI1MlhoTTQ5N2R2Tm5PdHlYSUx2VXVPaWVWZlZRN0t6c3c2ekNzbHRsNTlEemxoeURBPT0K",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.27.2/SBP_0.27.2_x64-setup.exe"
     }
   }
 }
