@@ -1,11 +1,11 @@
 {
-  "version": "0.26.36",
-  "notes": "The buttons at the top right fit on smaller screens again. When space is short, Export .sbp, Reports, Training, Light / dark and About move under More, and Plan / 3D always stays in sight.",
-  "pub_date": "2026-12-22T13:58:52.389Z",
+  "version": "0.26.37",
+  "notes": "The bottom of the plan is tidier: the compass and the legends no longer cover the Draw command line or hide behind the playback bar, and the Draw buttons stop at the tool card. Starting Play blast now closes Draw, and the other way round.",
+  "pub_date": "2027-01-01T11:57:33.575Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG02TTRHVkJxWG1PSHEyZ3FHc1g0d3R6QnBvb01yZWMrSWJXd3liSVpqRklMdXhxSFF6SnY3dElwZ3VXdlBkeHhrdUJQb1MwUzNMWTFhV2lXUlZjMHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ3OTI5CWZpbGU6U0JQXzAuMjYuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzYKVk0vbHhvR2hqdTNJRW1OZmErOWZLQ3RuOGJFOVZranJGV3NwczZyTWE5d2h4c2hJOU1zRjA4eTU4eWlUeU5ic2J2WUVlYXN0aTJtWjdmeE41NUw2QUE9PQo=",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.36/SBP_0.26.36_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHR1OFYzMFF1dVhwVkZPSkl6akJCdzVhN0VaNmlLcG9tdUlUVHcvSEZjZ1h2Z3JoNXI3c29OWngyZG9mcURnRVNDZ3R4RGhLNm9UNCtZRkxBSWNmMmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0NjUxCWZpbGU6U0JQXzAuMjYuMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjYuMzcKUW9RSCtnT0ZjcGFRaU5KdFpwSGQzZkM0Tlhwcm92ZzJxOHpKT1RzNHhBdmREYUxTTW53Vm1XZTZrMjFMeVFtVzNJS1ZZK2Fzdk5GbWFNOUM3SnNmQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.26.37/SBP_0.26.37_x64-setup.exe"
     }
   }
 }
