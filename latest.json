@@ -1,11 +1,11 @@
 {
-  "version": "0.27.3",
-  "notes": "New under Predictions: Rock structure. Give SBP the joints in the rock and it shows whether the blast fires in a good or a poor direction, and the nearest better one. It fits soft and open seams through the holes that met them, and puts stemming across them in one click. SBP now says when the online store is not answering and where your work is kept. Show the holes also brings up a blast that was hidden.",
-  "pub_date": "2027-01-02T05:57:08.762Z",
+  "version": "0.27.4",
+  "notes": "New on the dashboard: Schedule. Every blast still to come, over all your pits, on one calendar with its drill rig, the days it is drilled, and its plan, charge and blast dates. Type your own rigs, metres a day and days off. SBP shows which blasts will not be drilled in time, which dates clash, and whether one more rig would help. Save it as a PDF, for Excel, or as a calendar file.",
+  "pub_date": "2027-01-02T08:25:55.577Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSHZMd2s0TVg0clkzWkt5M3lNcDN3bGd0NUxlTm01bjRaWnJlSlc3NjVsT2VYV3VwQllHaG1Wa0ZnTk5wMUwxOWg4QWloSndtWmdvS2krRkwxeWRnSUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY5NDI2CWZpbGU6U0JQXzAuMjcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy4zClErZ1hYY0diZEJsd0R3R3NqTXhEMi9od2ROeDFWcm0xa002NDQ4djBUa3hyMzZ4NkdXRUZJS3kvclVGenM0WWhIY0tqVXVWS1N3V3hVUmVjb24zMkR3PT0K",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.27.3/SBP_0.27.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG0vVER6TFA4dm4xL3BSZXVVcnVNd0hjSmZBbUY3YncySVR0MHIydFlvRXA0SlRrUlROdUxTTUd0Yjd3cE9xYzFaSlV2SzR2T2RvV1NtR2Zzbm5wbkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc4MzUzCWZpbGU6U0JQXzAuMjcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy40CjNRRzJyTmZiZTBNQ1l0RXNmOURXdmg1c2tpWmVsTFNuWWw0SVA0T3BzR00velBXZlNtd0kwOUs5TzJxQVhvNnpuYXU1emlOVDBnbnRpdlZKWGFEOUR3PT0K",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.27.4/SBP_0.27.4_x64-setup.exe"
     }
   }
 }
