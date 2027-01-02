@@ -1,11 +1,11 @@
 {
-  "version": "0.27.4",
-  "notes": "New on the dashboard: Schedule. Every blast still to come, over all your pits, on one calendar with its drill rig, the days it is drilled, and its plan, charge and blast dates. Type your own rigs, metres a day and days off. SBP shows which blasts will not be drilled in time, which dates clash, and whether one more rig would help. Save it as a PDF, for Excel, or as a calendar file.",
-  "pub_date": "2027-01-02T08:25:55.577Z",
+  "version": "0.27.5",
+  "notes": "New under Predictions: Trials. Changed the pattern, the explosive or the timing on some blasts? Put them beside your usual ones. SBP compares cost a tonne, rock size, vibration, air-blast and how far rock was thrown, and says whether each difference is real or could just be chance. It warns when the comparison is not fair, and shows a yearly saving only when the cost difference is real. Save it as a PDF or for Excel.",
+  "pub_date": "2027-01-02T14:57:04.854Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG0vVER6TFA4dm4xL3BSZXVVcnVNd0hjSmZBbUY3YncySVR0MHIydFlvRXA0SlRrUlROdUxTTUd0Yjd3cE9xYzFaSlV2SzR2T2RvV1NtR2Zzbm5wbkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc4MzUzCWZpbGU6U0JQXzAuMjcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy40CjNRRzJyTmZiZTBNQ1l0RXNmOURXdmg1c2tpWmVsTFNuWWw0SVA0T3BzR00velBXZlNtd0kwOUs5TzJxQVhvNnpuYXU1emlOVDBnbnRpdlZKWGFEOUR3PT0K",
-      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.27.4/SBP_0.27.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNnV4TEFxWHJGSG9HQW1NdSs5bGFFcVZ5SERNeDFjbjQ0bFVQNSttTXdTbm1kVzNodVZnSTV2bHpMZXBTVEtaNzFFa0JkWmlKdWZxL0VKWDNnREt1TndIRUhHYXhxUHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTAxODIyCWZpbGU6U0JQXzAuMjcuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy41CkM3RS9qYWZPN1MzallkWXNUUG9hbDJ0dmxFd01xT2RQRWJKUlZRd3FGendERTkvOVowMDlXZEtMdmd1d1RUZ2JqUHhmSzZEYU1kMDdGSTlzdjB3dERBPT0K",
+      "url": "https://raw.githubusercontent.com/enaexsbp-ai/sbp-releases/main/0.27.5/SBP_0.27.5_x64-setup.exe"
     }
   }
 }
